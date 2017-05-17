@@ -1,5 +1,6 @@
 Welcome to the PrintDialog_Backend wiki!
 
+This is a part of my GSoC'17 project under [The Linux Foundation](https://www.linuxfoundation.org).
 Here's the project plan I'm adhering to : [Project Plan: Common Print Dialog](https://docs.google.com/document/d/1OhPCdYRYftfQkuKljjjCNdxcnsm-6TlluyGeQL35tdM/edit)
 
 I'll be heavily referring to the [GTK Print Dialog](https://developer.gnome.org/gtk3/stable/gtk3-High-level-Printing-API.html#GtkPrintOperation-struct) for getting help with my work. :smiley: 
