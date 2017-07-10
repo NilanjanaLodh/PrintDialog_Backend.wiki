@@ -1,4 +1,4 @@
-This repository contains the following 3 components:
+This repository contains the following 4 main components:
 * The **dbus interface** (_interface/_ folder)
  Contains the xml interface definitions for backend and frontend
 * The **cups and ipp backend**(_CUPS_src/_ folder)  implementing the org.openprinting.Backend interface 
