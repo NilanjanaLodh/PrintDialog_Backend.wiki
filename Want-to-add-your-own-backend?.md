@@ -1,6 +1,6 @@
 Just in case you are interested in implementing your own backend too, here is a short guide and a couple of tips. Hope these help! :smile: 
 
-* The new backend should be in accordance in the dbus interface defined in `interface/` folder.
+* The new backend should be in accordance with the dbus interface defined in `interface/` folder.
 
    - You need to provide an implementation for the functions defined in the backend dbus interface(i.e. org.openprinting.Backend.xml) ; and 
    - subscribe to the signals emitted by the frontend (defined in org.openprinting.Frontend.xml)
