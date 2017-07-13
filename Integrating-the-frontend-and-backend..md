@@ -1,5 +1,3 @@
-Refer to [previous page](https://github.com/NilanjanaLodh/PrintDialog_Backend/wiki/2.-How-the-backend-and-frontend-fit-together%3F) to understand this better.
-
 
 The frontend client needs to include the following headers: 
 * frontend_helper.h : To be able to use _FrontendObj_. This way the frontend can talk to the backends over dbus without worrying about dbus details. 
