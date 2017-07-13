@@ -1,0 +1,2 @@
+Here's a birds eye view of how the frontend and backend fit together:
+![How the backend and frontend fit together](https://lh3.googleusercontent.com/-YXM1zP8XZ6Y/WWff1MsgsmI/AAAAAAAAR70/Wi41jQfjenExoBzIRYNG43qccvtq9FoOgCL0BGAYYCw/h1446/2922248986575404611%253Faccount_id%253D1)
