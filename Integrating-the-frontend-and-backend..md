@@ -10,6 +10,6 @@ During compilation, the frontend needs to link to the object files for each of t
 To make it a tad easier,
 All these object files have been packed into a static library. Basically following these steps will make integration easier:
 * include CPD.h from the release folder. Make sure the realease folder is in your include path : `-I$(DIR)/release/headers`
-* link to libCPD.a . Make sure the release folder is in your linking path : `-L$(DIR)/release/libs`
+* link to libCPD.a (`-lCPD`). Make sure the release folder is in your linking path : `-L$(DIR)/release/libs`
 
 Take a look at the Makefile for an example.
