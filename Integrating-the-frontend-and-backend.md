@@ -13,3 +13,14 @@ All these object files have been packed into a static library. Basically followi
 * link to libCPD.a ( `-lCPD` ). Make sure the release folder is in your linking path : `-L$(DIR)/release/libs`
 
 Take a look at the Makefile for an example.
+
+
+***
+
+## Dealing with FrontendObj
+Instantiate a new FrontendObj in the following way
+`FrontendObj *f = get_new_FrontendObj("sample_instance", add_cb, rem_cb);`
+
+Replace "sample_instance" with the your preferred instnace name. Leave it `NULL` if you don't want one.
+
+`add_cb` and `rem_cb` are callback functions, these functions will be called by FrontendObj when a destination is added/ removed, respectively. These functions will help you if you want to take some action in your frontend client application when a printer is removed or added.
