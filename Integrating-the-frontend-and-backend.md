@@ -19,6 +19,7 @@ Take a look at the Makefile for an example.
 
 ## Dealing with FrontendObj
 Instantiate a new FrontendObj in the following way
+
 `FrontendObj *f = get_new_FrontendObj("sample_instance", add_cb, rem_cb);`
 
 Replace "sample_instance" with the your preferred instnace name. Leave it `NULL` if you don't want one.
