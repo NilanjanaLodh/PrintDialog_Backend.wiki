@@ -22,6 +22,7 @@ Instantiate a new FrontendObj in the following way
 
 `FrontendObj *f = get_new_FrontendObj("sample_instance", add_cb, rem_cb);`
 
-Replace "sample_instance" with the your preferred instnace name. Leave it `NULL` if you don't want one.
+Replace "sample_instance" with the your preferred instance name. Leave it `NULL` if you don't want one.
+This instance name is appended at the end of the dbus name of your frontend.
 
 `add_cb` and `rem_cb` are callback functions, these functions will be called by FrontendObj when a destination is added/ removed, respectively. These functions will help you if you want to take some action in your frontend client application when a printer is removed or added.
