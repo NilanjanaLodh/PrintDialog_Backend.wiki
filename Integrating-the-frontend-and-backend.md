@@ -11,8 +11,8 @@ However,the frontend needn't include and link to these files individually. It ca
 * include CPD.h from the release folder. Make sure the realease folder is in your include path : `-I$(DIR)/release/headers`<br/>
 * link to the CPD Frontend shared library, i.e libCPDFrontend.so ( `-lCPDFrontend` ). Make sure the release folder is in your linking path : `-L$(DIR)/release/libs`
 </del>
-**Edit**: The libraries now have pkg-config support. See README for details on how to use them. 
-Take a look at the Makefile for an example.
+
+**Edit**: The libraries now have pkg-config support. See README for details. 
 
 
 ***
